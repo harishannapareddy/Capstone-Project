@@ -1,1 +1,4 @@
 file6.txt modi
+file6.txt created
+file6 new file
+
